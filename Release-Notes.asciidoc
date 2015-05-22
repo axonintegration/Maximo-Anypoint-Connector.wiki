@@ -27,7 +27,7 @@
 - Known Issues
 - Support Resources
 
-Release Notes for version 1.0.0 of the Maximo connector. These Release Notes accompany the  <Connector_Guide_URL> guide.
+Release Notes for version 1.0.0 of the Maximo connector. These Release Notes accompany the User Manual (https://github.com/axonintegration/Maximo-Anypoint-Connector/wiki/User-Manual).
  
 === Compatibility
 The Maximo connector is compatible with:
