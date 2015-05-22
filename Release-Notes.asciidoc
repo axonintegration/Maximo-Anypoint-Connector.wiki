@@ -101,6 +101,6 @@ Not applicable as this is the first public release
 
 === Support Resources
 
-- Learn how to Install and Configure Anypoint Connectors in Anypoint Studio.
+- Learn how to Install and Configure Anypoint Connectors in Anypoint Studio. (http://axonintegration.github.io/Maximo-Anypoint-Connector/apidocs/mule/maximo-config.html)
 - Access MuleSoft's MuleForge forum to pose questions and get help from Mule's broad community of users.
 - To access MuleSoft's expert support team, subscribe to Mule ESB Enterprise and log in to MuleSoft's Customer Portal.
