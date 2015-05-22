@@ -37,7 +37,6 @@ Synchronize data and automate business processes between IBM Maximo and third pa
 ..  Anypoint&trade; Studio  Visual Editor | XML Editor
 .. Example Code
 . Demo
-. F.A.Q
 . See Also
 
 ---
@@ -71,7 +70,7 @@ This connector is compiled using JDK 7.
 
 === Installing
 
-The connector distribution is obtainable by contacting Computime Ltd (http://www.computime.com.mt/) 
+The connector distribution is obtainable by contacting http://www.computime.com.mt/[Computime Ltd] 
 Once you are provided with the connector UpdateSite.zip package.  In the Studio navigate to 
 Help > Install New Software > Add > Navigate to the zip file on your local repository and install.
 
@@ -234,8 +233,6 @@ Flow Design:
     </flow>
 ---- 
 ---
-=== F.A.Q
-This section will be improved in upcoming versions and we start receiving questions.  Please contact Computime Ltd with any questions (info@computime.com.mt) and a ticket will be raised on our helpdesk system. 
 
 === See Also
 Maximo Integration Framework documentation available on the IBM Knowledge Center
