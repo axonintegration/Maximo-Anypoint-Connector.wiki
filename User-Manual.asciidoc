@@ -235,5 +235,4 @@ Flow Design:
 ---
 
 === See Also
-Maximo Integration Framework documentation available on the IBM Knowledge Center
-http://www-01.ibm.com/support/knowledgecenter/SSLKT6_7.1.0/com.ibm.mam.doc_7.1/pdf/mam71_integration_guide.pdf
+http://www-01.ibm.com/support/knowledgecenter/SSLKT6_7.1.0/com.ibm.mam.doc_7.1/pdf/mam71_integration_guide.pdf[Maximo Integration Framework documentation] available on the IBM Knowledge Center
