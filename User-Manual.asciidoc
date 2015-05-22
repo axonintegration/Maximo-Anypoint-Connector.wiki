@@ -72,7 +72,7 @@ This connector is compiled using JDK 7.
 
 The connector distribution is obtainable by contacting http://www.computime.com.mt/[Computime Ltd] 
 Once you are provided with the connector UpdateSite.zip package.  In the Studio navigate to 
-Help > Install New Software > Add > Navigate to the zip file on your local repository and install.
+Help -> Install New Software -> Add -> Navigate to the zip file on your local repository and install.
 
 === Configuring
 
@@ -87,8 +87,8 @@ This is the first public release of the connector.  Therefore this section is no
 == Using This Connector
 
 The current version of the Anypoint connector enables interaction with MIF exposed object structures.  
-This is done by creating Object Structures (Go To > Integration > Object Structures) linking one or more Maximo objects together in a hierarchy joined by relationships (all configured through Maximo).   
-A Web Service (Go To > Integration > Web Services) is then created based on this object structure and deployed.    Such services have a query, create, delete, update and sync methods exposed by default which can be restricted and secured as required.
+This is done by creating Object Structures (Go To -> Integration -> Object Structures) linking one or more Maximo objects together in a hierarchy joined by relationships (all configured through Maximo).   
+A Web Service (Go To -> Integration -> Web Services) is then created based on this object structure and deployed.    Such services have a query, create, delete, update and sync methods exposed by default which can be restricted and secured as required.
 
 This connector offers two operations, one for "Query" on an object structure, and the other for "Updates".  Updates include a mix of create, update, delete methods.  
 
