@@ -1,0 +1,2 @@
+IBM Maximo Asset Management is a comprehensive solution for managing physical assets on a common platform in asset-intensive industries. The Maximo Anypoint Connector uses the integration layer provided by IBM Maximo Asset Management called Maximo Integration Framework (MIF).  
+MIF provides web services to support application services.  MIF web services are configured through administrator screens provided by Maximo itself and expose and enable interaction to Maximo entities, customized as required by the client.  
